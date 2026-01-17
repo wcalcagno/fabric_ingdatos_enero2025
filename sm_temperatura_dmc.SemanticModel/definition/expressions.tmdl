@@ -1,0 +1,9 @@
+expression 'DirectLake - silver_wcl' =
+		let
+		    Source = AzureStorage.DataLake("https://onelake.dfs.fabric.microsoft.com/0fb31dcd-c416-4463-bd90-6a5ba627b962/bad6b860-d55f-4db5-9862-683be9663c4f", [HierarchicalNavigation=true])
+		in
+		    Source
+	lineageTag: 0a87b836-742a-4cf7-9413-a78f39b04a05
+
+	annotation PBI_IncludeFutureArtifacts = False
+

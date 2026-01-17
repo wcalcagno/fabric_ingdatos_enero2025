@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Eventhouse",
+    "displayName": "eh_walter_Calcagno",
+    "description": "eh_walter_Calcagno"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "bfbcedd9-4380-a75f-4484-94a0349eb740"
+  }
+}

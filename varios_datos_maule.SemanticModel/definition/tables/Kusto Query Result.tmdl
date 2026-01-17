@@ -1,0 +1,162 @@
+table 'Kusto Query Result'
+	lineageTag: afebae5e-083d-4951-901b-6127a2b855be
+
+	column dateTime
+		dataType: string
+		lineageTag: dbb084c9-d699-4d94-aa15-635183ccc76d
+		summarizeBy: none
+		sourceColumn: dateTime
+
+		annotation SummarizationSetBy = Automatic
+
+	column description
+		dataType: string
+		lineageTag: ca9e0409-814b-4dcf-bd8a-b4877c87f1b1
+		summarizeBy: none
+		sourceColumn: description
+
+		annotation SummarizationSetBy = Automatic
+
+	column hasPrecipitation
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: c7fed94c-e175-436e-98ce-6c0143a76627
+		summarizeBy: none
+		sourceColumn: hasPrecipitation
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperature_value
+		dataType: double
+		lineageTag: ca267d2f-5a5b-454d-b9cb-a4d2fc518046
+		summarizeBy: sum
+		sourceColumn: temperature_value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column realFeelTemperature_value
+		dataType: double
+		lineageTag: 5367c46c-ed01-4215-9164-73940bc45747
+		summarizeBy: sum
+		sourceColumn: realFeelTemperature_value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column relativeHumidity
+		dataType: int64
+		formatString: 0
+		lineageTag: 6b4e8a25-c48a-4927-a823-cc0ffe0ce4fa
+		summarizeBy: sum
+		sourceColumn: relativeHumidity
+
+		annotation SummarizationSetBy = Automatic
+
+	column dewPoint_value
+		dataType: double
+		lineageTag: 62436d2b-2ede-4dc2-92a3-9ce65c391010
+		summarizeBy: sum
+		sourceColumn: dewPoint_value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column wind_value
+		dataType: double
+		lineageTag: a98a88f9-197d-4e8e-95d3-e7ddeb244086
+		summarizeBy: sum
+		sourceColumn: wind_value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column windGust_value
+		dataType: double
+		lineageTag: db624604-fd59-4b6c-8930-415573ec607e
+		summarizeBy: sum
+		sourceColumn: windGust_value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column uvIndex
+		dataType: int64
+		formatString: 0
+		lineageTag: e5bebf35-00ee-4240-b107-9fdc96529fa4
+		summarizeBy: sum
+		sourceColumn: uvIndex
+
+		annotation SummarizationSetBy = Automatic
+
+	column visibility_value
+		dataType: double
+		lineageTag: 3624efe1-f5fb-4866-aac1-9ea6c07eef7a
+		summarizeBy: sum
+		sourceColumn: visibility_value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cloudCover
+		dataType: string
+		lineageTag: 732ae26e-cce8-4cb7-b0ec-ebdb10ebf126
+		summarizeBy: none
+		sourceColumn: cloudCover
+
+		annotation SummarizationSetBy = Automatic
+
+	column pressure_value
+		dataType: double
+		lineageTag: 4f039c78-4579-4f68-860b-0065630e4c43
+		summarizeBy: sum
+		sourceColumn: pressure_value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Kusto Query Result' = m
+		mode: directQuery
+		source = ```
+				let
+				Source = AzureDataExplorer.Contents("https://trd-k8vjv89qhx1g0bxxt2.z8.kusto.fabric.microsoft.com", "1e7aae7f-1ab9-45a2-8e72-0e9d4ba6f967", "// Seleccionar 100 registros y extraer el valor de temperature desde el JSON
+				tiempo_talca
+				| take 100
+				| extend temperature_value = todouble(temperature.value),
+				         realFeelTemperature_value = todouble(realFeelTemperature.value),
+				         realFeelTemperatureShade_value = todouble(realFeelTemperatureShade.value),
+				         dewPoint_value = todouble(dewPoint.value),
+				         wind_value = todouble(wind.value),
+				         windGust_value = todouble(windGust.value),
+				         visibility_value = todouble(visibility.value),
+				         cloudCeiling_value = todouble(cloudCeiling.value),
+				         pressure_value = todouble(pressure.value),
+				         apparentTemperature_value = todouble(apparentTemperature.value),
+				         windChillTemperature_value = todouble(windChillTemperature.value)
+				| project 
+				    dateTime,
+				    description,
+				    hasPrecipitation,
+				    temperature_value,
+				    realFeelTemperature_value,
+				    relativeHumidity,
+				    dewPoint_value,
+				    wind_value,
+				    windGust_value,
+				    uvIndex,
+				    visibility_value,
+				    cloudCover,
+				    pressure_value", [])
+				in
+				Source
+				```
+
+	annotation PBI_ResultType = Table
+

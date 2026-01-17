@@ -1,0 +1,40 @@
+{
+  "queryset": {
+    "version": "1.0.0",
+    "dataSources": [
+      {
+        "id": "477a3a59-ad76-46c5-bf9a-ab002d6d7303",
+        "clusterUri": "https://trd-k8vjv89qhx1g0bxxt2.z8.kusto.fabric.microsoft.com",
+        "type": "Fabric",
+        "databaseItemId": "1e7aae7f-1ab9-45a2-8e72-0e9d4ba6f967",
+        "databaseItemName": "eh_walter_Calcagno"
+      }
+    ],
+    "tabs": [
+      {
+        "id": "c3255e6c-cba3-46d0-89dd-5690ab40f78d",
+        "content": "//***********************************************************************************************************\n// Here are two articles to help you get started with KQL:\n// KQL reference guide - https://aka.ms/KQLguide\n// SQL - KQL conversions - https://aka.ms/sqlcheatsheet\n//***********************************************************************************************************\n\n// Use \"take\" to view a sample number of records in the table and check the data.\nYOUR_TABLE_HERE\n| take 100\n\n// See how many records are in the table.\nYOUR_TABLE_HERE\n| count\n\n// This query returns the number of ingestions per hour in the given table.\nYOUR_TABLE_HERE\n| summarize IngestionCount = count() by bin(ingestion_time(), 1h)\n\n",
+        "title": "Tab",
+        "dataSourceId": "477a3a59-ad76-46c5-bf9a-ab002d6d7303"
+      },
+      {
+        "id": "fe9d251d-7963-4119-9ad3-9e810039053c",
+        "content": "// 1. Temperatura promedio, máxima y mínima por día\ntiempo_talca\n| where isnotnull(temperature)\n| extend fecha = format_datetime(todatetime(dateTime), 'yyyy-MM-dd')\n| summarize \n    temp_promedio = avg(todouble(temperature)),\n    temp_maxima = max(todouble(temperature)),\n    temp_minima = min(todouble(temperature)),\n    registros = count()\n    by fecha\n| order by fecha desc\n\n// 2. Días con precipitación y cantidad total de registros con lluvia por mes\ntiempo_talca\n| where hasPrecipitation == true\n| extend mes = format_datetime(todatetime(dateTime), 'yyyy-MM')\n| summarize \n    dias_con_lluvia = dcount(format_datetime(todatetime(dateTime), 'yyyy-MM-dd')),\n    total_registros_lluvia = count()\n    by mes\n| order by mes desc\n\n// 3. Humedad relativa promedio por rango de temperatura\ntiempo_talca\n| where isnotnull(relativeHumidity) and isnotnull(temperature)\n| extend rango_temp = case(\n    todouble(temperature) < 10, \"Frío (<10°C)\",\n    todouble(temperature) < 20, \"Templado (10-20°C)\",\n    todouble(temperature) < 30, \"Cálido (20-30°C)\",\n    \"Muy cálido (>30°C)\"\n)\n| summarize \n    humedad_promedio = avg(tolong(relativeHumidity)),\n    registros = count()\n    by rango_temp\n| order by humedad_promedio desc\n\n// 4. Índice UV promedio por descripción del clima\ntiempo_talca\n| where isnotnull(uvIndex)\n| summarize \n    uv_promedio = avg(tolong(uvIndex)),\n    uv_maximo = max(tolong(uvIndex)),\n    frecuencia = count()\n    by description\n| order by uv_promedio desc\n\n// 5. Velocidad del viento promedio y ráfagas por tipo de cobertura de nubes\ntiempo_talca\n| where isnotnull(wind) and isnotnull(windGust)\n| summarize \n    viento_promedio = avg(todouble(wind)),\n    rafaga_promedio = avg(todouble(windGust)),\n    rafaga_maxima = max(todouble(windGust)),\n    observaciones = count()\n    by cloudCover\n| order by viento_promedio desc\n",
+        "title": "",
+        "dataSourceId": "477a3a59-ad76-46c5-bf9a-ab002d6d7303"
+      },
+      {
+        "id": "72f34923-d237-4c64-b019-a5ba4f8bf409",
+        "content": "// View a representation of the schema as a table with column names, column type, and data type.\ntiempo_talca\n| getschema\n",
+        "title": "",
+        "dataSourceId": "477a3a59-ad76-46c5-bf9a-ab002d6d7303"
+      },
+      {
+        "id": "36587ff9-cca6-49f5-b204-9caec46c45d2",
+        "content": "// Seleccionar 100 registros y extraer el valor de temperature desde el JSON\ntiempo_talca\n| take 100\n| extend temperature_value = todouble(temperature.value),\n         realFeelTemperature_value = todouble(realFeelTemperature.value),\n         realFeelTemperatureShade_value = todouble(realFeelTemperatureShade.value),\n         dewPoint_value = todouble(dewPoint.value),\n         wind_value = todouble(wind.value),\n         windGust_value = todouble(windGust.value),\n         visibility_value = todouble(visibility.value),\n         cloudCeiling_value = todouble(cloudCeiling.value),\n         pressure_value = todouble(pressure.value),\n         apparentTemperature_value = todouble(apparentTemperature.value),\n         windChillTemperature_value = todouble(windChillTemperature.value)\n| project \n    dateTime,\n    description,\n    hasPrecipitation,\n    temperature_value,\n    realFeelTemperature_value,\n    relativeHumidity,\n    dewPoint_value,\n    wind_value,\n    windGust_value,\n    uvIndex,\n    visibility_value,\n    cloudCover,\n    pressure_value",
+        "title": "",
+        "dataSourceId": "477a3a59-ad76-46c5-bf9a-ab002d6d7303"
+      }
+    ]
+  }
+}

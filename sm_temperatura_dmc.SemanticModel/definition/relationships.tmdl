@@ -1,0 +1,8 @@
+relationship 6ae88c65-b32d-456b-da79-1e4a73785537
+	fromColumn: ft_temperatura_dmc.CodigoNacional
+	toColumn: dim_estaciones.CodigoNacional
+
+relationship ee726d20-f7dc-727a-c4ae-0c29cb0e05f6
+	fromColumn: ft_temperatura_dmc.time
+	toColumn: dim_tiempo.time
+

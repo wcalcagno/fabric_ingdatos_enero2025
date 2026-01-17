@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "nb_crear_mensajes"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "545934ed-7a2d-9586-4d30-f398090ae9cd"
+  }
+}

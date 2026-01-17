@@ -1,0 +1,42 @@
+table ft_temperatura_dmc
+	lineageTag: d28a8863-58ef-4ad5-8a6c-a6dcdb777655
+	sourceLineageTag: [dbo].[ft_temperatura_dmc]
+
+	column time
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 2c701217-09d9-4461-8ef9-5f80fe1612fd
+		sourceLineageTag: time
+		summarizeBy: none
+		sourceColumn: time
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ts_Valor
+		dataType: double
+		lineageTag: be18b214-c8ac-4036-b2dd-6df2d6712beb
+		sourceLineageTag: Ts_Valor
+		summarizeBy: sum
+		sourceColumn: Ts_Valor
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CodigoNacional
+		dataType: int64
+		formatString: 0
+		lineageTag: dc684f60-19f2-4bb2-a84e-cfb57d38b728
+		sourceLineageTag: CodigoNacional
+		summarizeBy: none
+		sourceColumn: CodigoNacional
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ft_temperatura_dmc = entity
+		mode: directLake
+		source
+			entityName: ft_temperatura_dmc
+			schemaName: dbo
+			expressionSource: 'DirectLake - silver_wcl'
+

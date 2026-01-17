@@ -1,0 +1,55 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {},
+  "name": "df_train_data_ml",
+  "queryGroups": [
+    {
+      "id": "6f1108df-d70d-4cc0-a1a5-98719f073df3",
+      "name": "origenes",
+      "description": ""
+    },
+    {
+      "id": "660cbe1f-1672-441a-9259-ef72806b6d0e",
+      "name": "destino",
+      "description": "",
+      "order": 1
+    }
+  ],
+  "documentLocale": "es-ES",
+  "queriesMetadata": {
+    "dim_estaciones": {
+      "queryId": "3a44e0c7-e160-4e1b-b263-cfbef13ad290",
+      "queryName": "dim_estaciones",
+      "queryGroupId": "6f1108df-d70d-4cc0-a1a5-98719f073df3"
+    },
+    "dim_tiempo": {
+      "queryId": "b76286e2-6ffe-47a5-8ac5-a3618cac6e9c",
+      "queryName": "dim_tiempo",
+      "queryGroupId": "6f1108df-d70d-4cc0-a1a5-98719f073df3"
+    },
+    "ft_temperatura_dmc": {
+      "queryId": "ef93ff46-60b9-4c98-9a70-9a32e97bbf0c",
+      "queryName": "ft_temperatura_dmc",
+      "queryGroupId": "6f1108df-d70d-4cc0-a1a5-98719f073df3"
+    },
+    "ft_temperatura_dmc (2)": {
+      "queryId": "52bae781-5018-4779-8da0-84ae8f46b5fb",
+      "queryName": "ft_temperatura_dmc (2)",
+      "queryGroupId": "660cbe1f-1672-441a-9259-ef72806b6d0e",
+      "loadEnabled": false
+    },
+    "ft_temperatura_dmc (2)_DataDestination": {
+      "queryId": "95ccb6de-b073-4399-8929-cf989a233cb6",
+      "queryName": "ft_temperatura_dmc (2)_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"9a7cfb98-26b7-44be-96c0-da8e5055c8ac\",\"DatasourceId\":\"b3d867e7-47ae-4453-9a56-6e1b796c8f0c\"}"
+    }
+  ]
+}

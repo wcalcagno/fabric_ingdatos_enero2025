@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "varios_datos_maule"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1c8d1078-a4e2-ad5d-4935-68adf9157b52"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "sm_temperatura_dmc"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "cd3f8bd9-c9a7-8ec4-425e-3c25ef60c340"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "nb_entrenar_ml_predictivo_arima_tiempo_dmc"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "825de934-b7d0-8fd4-427b-037a5413fd25"
+  }
+}

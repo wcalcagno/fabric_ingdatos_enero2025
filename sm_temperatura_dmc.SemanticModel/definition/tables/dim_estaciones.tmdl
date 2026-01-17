@@ -1,0 +1,53 @@
+table dim_estaciones
+	lineageTag: ed237851-a447-4a62-a0f9-c50c820ecea9
+	sourceLineageTag: [dbo].[dim_estaciones]
+
+	column latitud
+		dataType: double
+		lineageTag: c2171658-2f20-4386-8ae7-3fae25247240
+		sourceLineageTag: latitud
+		summarizeBy: none
+		sourceColumn: latitud
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column longitud
+		dataType: double
+		lineageTag: 3a7ce3ef-146f-4788-9946-e93bcb0902d4
+		sourceLineageTag: longitud
+		summarizeBy: none
+		sourceColumn: longitud
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CodigoNacional
+		dataType: int64
+		lineageTag: 92da94a6-aa20-427e-b07a-bbb2f4314217
+		sourceLineageTag: CodigoNacional
+		summarizeBy: none
+		sourceColumn: CodigoNacional
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column nombreEstacion
+		dataType: string
+		lineageTag: e58119ea-2c92-4a2d-b20e-240fe6bcf7ee
+		sourceLineageTag: nombreEstacion
+		summarizeBy: none
+		sourceColumn: nombreEstacion
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_estaciones = entity
+		mode: directLake
+		source
+			entityName: dim_estaciones
+			schemaName: dbo
+			expressionSource: 'DirectLake - silver_wcl'
+
