@@ -1,0 +1,60 @@
+{
+  "config": "{\"version\":\"5.69\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY25SU12\",\"version\":{\"visual\":\"2.5.0\",\"report\":\"3.1.0\",\"page\":\"2.3.0\"},\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"useEnhancedTooltips\":true,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY25SU12",
+            "path": "BaseThemes/CY25SU12.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Página 1",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "b51f278306c11a055703",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"5116ade7870851110212\",\"layouts\":[{\"id\":0,\"position\":{\"x\":414.9340406619919,\"y\":116.73631784640997,\"z\":0,\"width\":831.023886451176,\"height\":436.8943380786433}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"dim_tiempo.Fecha\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(ft_temperatura_dmc.Ts_Valor)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_tiempo\",\"Type\":0},{\"Name\":\"f\",\"Entity\":\"ft_temperatura_dmc\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Fecha\"},\"Name\":\"dim_tiempo.Fecha\",\"NativeReferenceName\":\"Fecha\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Ts_Valor\"}},\"Function\":4},\"Name\":\"Sum(ft_temperatura_dmc.Ts_Valor)\",\"NativeReferenceName\":\"Máx. de Ts_Valor\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Fecha\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true}}",
+          "filters": "[]",
+          "height": 436.89,
+          "width": 831.02,
+          "x": 414.93,
+          "y": 116.74,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"51ad48ed678729e9d0b1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":15.025466653498315,\"y\":97.08763068414295,\"z\":1,\"width\":300.50933306996626,\"height\":150.25466653498313}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_estaciones.nombreEstacion\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_estaciones\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"nombreEstacion\"},\"Name\":\"dim_estaciones.nombreEstacion\",\"NativeReferenceName\":\"nombreEstacion\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_estaciones\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"nombreEstacion\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Cañal Bajo,  Osorno Ad.'\"}}]]}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 150.25,
+          "width": 300.51,
+          "x": 15.03,
+          "y": 97.09,
+          "z": 1.00
+        },
+        {
+          "config": "{\"name\":\"cdcb460ea7081287097b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":15.025466653498315,\"y\":302.82094332435065,\"z\":2,\"width\":300.50933306996626,\"height\":161.8127178069049}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_tiempo.time\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_tiempo\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"time\"},\"Name\":\"dim_tiempo.time\",\"NativeReferenceName\":\"time\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"time\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"data\":[{\"properties\":{\"startDate\":{\"expr\":{\"Literal\":{\"Value\":\"datetime'2009-09-15T13:08:14.435'\"}}},\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Between'\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_tiempo\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Comparison\":{\"ComparisonKind\":2,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"time\"}},\"Right\":{\"Literal\":{\"Value\":\"datetime'2009-09-15T00:00:00'\"}}}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 161.81,
+          "width": 300.51,
+          "x": 15.03,
+          "y": 302.82,
+          "z": 2.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

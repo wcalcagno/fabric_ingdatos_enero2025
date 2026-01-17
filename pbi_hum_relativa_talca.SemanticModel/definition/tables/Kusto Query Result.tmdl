@@ -1,0 +1,233 @@
+table 'Kusto Query Result'
+	lineageTag: 0b69b2e1-a1de-47a8-9179-e5096e34b03b
+
+	column dateTime
+		dataType: string
+		lineageTag: d8cbf023-c02c-4b52-b2b4-5551b36d25db
+		summarizeBy: none
+		sourceColumn: dateTime
+
+		annotation SummarizationSetBy = Automatic
+
+	column description
+		dataType: string
+		lineageTag: ce88c4d4-ff4c-4924-a54b-47046c2ca671
+		summarizeBy: none
+		sourceColumn: description
+
+		annotation SummarizationSetBy = Automatic
+
+	column hasPrecipitation
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 49769bb2-5c7d-47f8-8851-17e9fb94221e
+		summarizeBy: none
+		sourceColumn: hasPrecipitation
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperature
+		dataType: string
+		lineageTag: 87cd1a0d-04dc-4720-962a-a63b8ab8ddc8
+		summarizeBy: none
+		sourceColumn: temperature
+
+		annotation SummarizationSetBy = Automatic
+
+	column realFeelTemperature
+		dataType: string
+		lineageTag: be69e176-3dc2-425c-bd86-33b92f82caac
+		summarizeBy: none
+		sourceColumn: realFeelTemperature
+
+		annotation SummarizationSetBy = Automatic
+
+	column realFeelTemperatureShade
+		dataType: string
+		lineageTag: 7103f6d1-5f27-402f-8dac-739d73d0e83d
+		summarizeBy: none
+		sourceColumn: realFeelTemperatureShade
+
+		annotation SummarizationSetBy = Automatic
+
+	column relativeHumidity
+		dataType: int64
+		formatString: 0
+		lineageTag: 2aeb6e7e-3553-455f-bfef-447b40f7e5a7
+		summarizeBy: sum
+		sourceColumn: relativeHumidity
+
+		annotation SummarizationSetBy = Automatic
+
+	column dewPoint
+		dataType: string
+		lineageTag: b16959cc-0d8e-4567-b071-91ca5107c11f
+		summarizeBy: none
+		sourceColumn: dewPoint
+
+		annotation SummarizationSetBy = Automatic
+
+	column wind
+		dataType: string
+		lineageTag: 7fe658f8-8c5b-4645-88b1-ac070abc0b7b
+		summarizeBy: none
+		sourceColumn: wind
+
+		annotation SummarizationSetBy = Automatic
+
+	column windGust
+		dataType: string
+		lineageTag: 59f1ac49-78f2-47db-8733-e26319601f7c
+		summarizeBy: none
+		sourceColumn: windGust
+
+		annotation SummarizationSetBy = Automatic
+
+	column uvIndex
+		dataType: int64
+		formatString: 0
+		lineageTag: aa9f1cad-4ac1-4a34-9d20-735917400c56
+		summarizeBy: sum
+		sourceColumn: uvIndex
+
+		annotation SummarizationSetBy = Automatic
+
+	column uvIndexDescription
+		dataType: string
+		lineageTag: 5199b5e7-dbf8-4f40-abc7-59a3138f2af0
+		summarizeBy: none
+		sourceColumn: uvIndexDescription
+
+		annotation SummarizationSetBy = Automatic
+
+	column visibility
+		dataType: string
+		lineageTag: e0293a14-83db-4289-9ad4-d0b56d0bbc6f
+		summarizeBy: none
+		sourceColumn: visibility
+
+		annotation SummarizationSetBy = Automatic
+
+	column obstructionsToVisibility
+		dataType: string
+		lineageTag: 1a3f0ae2-2208-4d21-a487-003a19d93111
+		summarizeBy: none
+		sourceColumn: obstructionsToVisibility
+
+		annotation SummarizationSetBy = Automatic
+
+	column cloudCover
+		dataType: string
+		lineageTag: 86cfec3b-b2a1-4c28-ad8d-bc3863044656
+		summarizeBy: none
+		sourceColumn: cloudCover
+
+		annotation SummarizationSetBy = Automatic
+
+	column cloudCeiling
+		dataType: string
+		lineageTag: e31ad36a-4821-4293-9897-7b714c9e8e5e
+		summarizeBy: none
+		sourceColumn: cloudCeiling
+
+		annotation SummarizationSetBy = Automatic
+
+	column pressure
+		dataType: string
+		lineageTag: 09c212fa-b753-4391-8cd1-14c9fc5d0eba
+		summarizeBy: none
+		sourceColumn: pressure
+
+		annotation SummarizationSetBy = Automatic
+
+	column pressureTendency
+		dataType: string
+		lineageTag: 785990ff-27b7-4a5a-81f0-099da1230b0c
+		summarizeBy: none
+		sourceColumn: pressureTendency
+
+		annotation SummarizationSetBy = Automatic
+
+	column pastTwentyFourHourTemperatureDeparture
+		dataType: string
+		lineageTag: c09c1e1b-4ae2-49b8-a802-d0787ba03d63
+		summarizeBy: none
+		sourceColumn: pastTwentyFourHourTemperatureDeparture
+
+		annotation SummarizationSetBy = Automatic
+
+	column apparentTemperature
+		dataType: string
+		lineageTag: 4ef253f0-7bb1-4858-9218-f8f50b69ce2c
+		summarizeBy: none
+		sourceColumn: apparentTemperature
+
+		annotation SummarizationSetBy = Automatic
+
+	column windChillTemperature
+		dataType: string
+		lineageTag: 5ff96910-943c-44b0-b561-c28b676040b7
+		summarizeBy: none
+		sourceColumn: windChillTemperature
+
+		annotation SummarizationSetBy = Automatic
+
+	column wetBulbTemperature
+		dataType: string
+		lineageTag: 4f44fbb9-4d5a-4f32-a0d2-d655b421e20e
+		summarizeBy: none
+		sourceColumn: wetBulbTemperature
+
+		annotation SummarizationSetBy = Automatic
+
+	column precipitationSummary
+		dataType: string
+		lineageTag: 976ddd3c-6b26-47fd-9ea2-31d9699108ee
+		summarizeBy: none
+		sourceColumn: precipitationSummary
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatureSummary
+		dataType: string
+		lineageTag: 96d3c062-28c9-417a-93f7-e1800f78088b
+		summarizeBy: none
+		sourceColumn: temperatureSummary
+
+		annotation SummarizationSetBy = Automatic
+
+	column daytime
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 4c3a9d32-942a-4338-bb42-852b943e89fe
+		summarizeBy: none
+		sourceColumn: daytime
+
+		annotation SummarizationSetBy = Automatic
+
+	column location
+		dataType: string
+		lineageTag: dec75e89-717f-4835-89e9-3a8a98bc79d8
+		summarizeBy: none
+		sourceColumn: location
+
+		annotation SummarizationSetBy = Automatic
+
+	column locationName
+		dataType: string
+		lineageTag: 1a780565-b25f-4301-936d-0d16724d0713
+		summarizeBy: none
+		sourceColumn: locationName
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Kusto Query Result' = m
+		mode: directQuery
+		source =
+				let
+				Source = AzureDataExplorer.Contents("https://trd-k8vjv89qhx1g0bxxt2.z8.kusto.fabric.microsoft.com", "eh_walter_Calcagno", "tiempo_talca", [])
+				in
+				Source
+
+	annotation PBI_ResultType = Table
+

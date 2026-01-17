@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "varios_datos_maule"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3760d3e1-2d6f-a519-4f1c-cca56078f265"
+  }
+}

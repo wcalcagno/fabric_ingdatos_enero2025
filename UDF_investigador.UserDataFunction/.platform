@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "UserDataFunction",
+    "displayName": "UDF_investigador"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5ccb37e0-2ec0-8a24-4c43-6a14c3390811"
+  }
+}

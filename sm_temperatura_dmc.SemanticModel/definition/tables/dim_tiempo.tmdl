@@ -1,0 +1,90 @@
+table dim_tiempo
+	lineageTag: a8b616aa-4068-4954-adfc-9d2f866d1b83
+	sourceLineageTag: [dbo].[dim_tiempo]
+
+	column time
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 0236222f-1449-4dd7-a4a0-1d57bf22de45
+		sourceLineageTag: time
+		summarizeBy: none
+		sourceColumn: time
+
+		annotation SummarizationSetBy = Automatic
+
+	column Fecha
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 5bc04391-20f7-4f8b-ad85-ef0197c616eb
+		sourceLineageTag: Fecha
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Día de la semana'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5ca42ce5-c1cf-47fa-89f0-5f06c7018aac
+		sourceLineageTag: Día de la semana
+		summarizeBy: none
+		sourceColumn: Día de la semana
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Nombre del día'
+		dataType: string
+		lineageTag: 2ca2476a-0ddc-42fa-ab6c-0717daa519a3
+		sourceLineageTag: Nombre del día
+		summarizeBy: none
+		sourceColumn: Nombre del día
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mes
+		dataType: double
+		lineageTag: ad097bb1-cf5d-4141-90df-7ce9e69ed2a9
+		sourceLineageTag: Mes
+		summarizeBy: none
+		sourceColumn: Mes
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Nombre del mes'
+		dataType: string
+		lineageTag: f1d8ba60-94d0-4161-baf7-f4a99945a293
+		sourceLineageTag: Nombre del mes
+		summarizeBy: none
+		sourceColumn: Nombre del mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Inicio del mes'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 8ee4ee0c-38be-4275-9a9a-1b6c5335ed52
+		sourceLineageTag: Inicio del mes
+		summarizeBy: none
+		sourceColumn: Inicio del mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Final del mes'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 10b36d7e-2e9c-456f-8ffe-ab117e86f267
+		sourceLineageTag: Final del mes
+		summarizeBy: none
+		sourceColumn: Final del mes
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_tiempo = entity
+		mode: directLake
+		source
+			entityName: dim_tiempo
+			schemaName: dbo
+			expressionSource: 'DirectLake - silver_wcl'
+

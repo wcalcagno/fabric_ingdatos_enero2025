@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "nb_ingesta_spark_streaming"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "97b9c17b-a25c-8fbe-42b6-1be680e9cfc9"
+  }
+}

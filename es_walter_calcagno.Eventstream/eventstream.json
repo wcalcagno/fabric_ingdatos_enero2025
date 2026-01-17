@@ -1,0 +1,3377 @@
+{
+  "sources": [
+    {
+      "id": "a0134bac-fc3b-4274-8918-699ad65d1510",
+      "name": "new-source",
+      "type": "RealTimeWeather",
+      "properties": {
+        "latitude": -35.43,
+        "longitude": -71.67
+      }
+    }
+  ],
+  "destinations": [
+    {
+      "id": "0259f2f6-101e-492a-bcec-8bfaec826bd0",
+      "name": "Eventhouse",
+      "type": "Eventhouse",
+      "properties": {
+        "dataIngestionMode": "ProcessedIngestion",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "itemId": "4ba6f967-0e9d-8e72-45a2-1ab91e7aae7f",
+        "databaseName": "eh_walter_Calcagno",
+        "tableName": "tiempo_talca",
+        "inputSerialization": {
+          "type": "Json",
+          "properties": {
+            "encoding": "UTF8"
+          }
+        }
+      },
+      "inputNodes": [
+        {
+          "name": "ManageFields"
+        }
+      ],
+      "inputSchemas": [
+        {
+          "name": "ManageFields",
+          "schema": {
+            "columns": [
+              {
+                "name": "dateTime",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "description",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "hasPrecipitation",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "temperature",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "realFeelTemperature",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "realFeelTemperatureShade",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "relativeHumidity",
+                "type": "BigInt",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "dewPoint",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "wind",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "direction",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "degrees",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "description",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "speed",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "windGust",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "direction",
+                    "type": "Record",
+                    "fields": [],
+                    "items": null
+                  },
+                  {
+                    "name": "speed",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "uvIndex",
+                "type": "BigInt",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "uvIndexDescription",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "visibility",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "obstructionsToVisibility",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "cloudCover",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "cloudCeiling",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "pressure",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "pressureTendency",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "description",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "code",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "pastTwentyFourHourTemperatureDeparture",
+                "type": "Record",
+                "fields": [],
+                "items": null
+              },
+              {
+                "name": "apparentTemperature",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "windChillTemperature",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "wetBulbTemperature",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "precipitationSummary",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "pastHour",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past3Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past6Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past9Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past12Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past18Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past24Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "temperatureSummary",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "past6Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "minimum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      },
+                      {
+                        "name": "maximum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past12Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "minimum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      },
+                      {
+                        "name": "maximum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past24Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "minimum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      },
+                      {
+                        "name": "maximum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "daytime",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "location",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "latitude",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "longitude",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "locationName",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "iconCode",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "BigInt",
+                    "fields": null,
+                    "items": null
+                  }
+                ],
+                "items": null
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "c000a3ac-78dc-419a-865e-c8f2608f061f",
+      "name": "Lakehouse",
+      "type": "Lakehouse",
+      "properties": {
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "itemId": "c155b363-2a2c-ae95-4116-88eb0930ce48",
+        "schema": "dbo",
+        "deltaTable": "tiempo_talca",
+        "inputSerialization": {
+          "type": "Json",
+          "properties": {
+            "encoding": "UTF8"
+          }
+        }
+      },
+      "inputNodes": [
+        {
+          "name": "ManageFields"
+        }
+      ],
+      "inputSchemas": [
+        {
+          "name": "ManageFields",
+          "schema": {
+            "columns": [
+              {
+                "name": "dateTime",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "description",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "hasPrecipitation",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "temperature",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "realFeelTemperature",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "realFeelTemperatureShade",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "relativeHumidity",
+                "type": "BigInt",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "dewPoint",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "wind",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "direction",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "degrees",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "description",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "speed",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "windGust",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "direction",
+                    "type": "Record",
+                    "fields": [],
+                    "items": null
+                  },
+                  {
+                    "name": "speed",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "uvIndex",
+                "type": "BigInt",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "uvIndexDescription",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "visibility",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "obstructionsToVisibility",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "cloudCover",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "cloudCeiling",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "pressure",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "pressureTendency",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "description",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "code",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "pastTwentyFourHourTemperatureDeparture",
+                "type": "Record",
+                "fields": [],
+                "items": null
+              },
+              {
+                "name": "apparentTemperature",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "windChillTemperature",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "wetBulbTemperature",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "precipitationSummary",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "pastHour",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past3Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past6Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past9Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past12Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past18Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past24Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "temperatureSummary",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "past6Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "minimum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      },
+                      {
+                        "name": "maximum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past12Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "minimum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      },
+                      {
+                        "name": "maximum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past24Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "minimum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      },
+                      {
+                        "name": "maximum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "daytime",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "location",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "latitude",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "longitude",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "locationName",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "iconCode",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "BigInt",
+                    "fields": null,
+                    "items": null
+                  }
+                ],
+                "items": null
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "streams": [
+    {
+      "id": "6bdedb2f-60fd-48bc-b31a-4ba6195478bb",
+      "name": "eswaltercalcagno-stream",
+      "type": "DefaultStream",
+      "properties": {},
+      "inputNodes": [
+        {
+          "name": "new-source"
+        }
+      ]
+    }
+  ],
+  "operators": [
+    {
+      "name": "ManageFields",
+      "type": "ManageFields",
+      "inputNodes": [
+        {
+          "name": "eswaltercalcagno-stream"
+        }
+      ],
+      "properties": {
+        "columns": [
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "dateTime",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "dateTime"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "description",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "description"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "hasPrecipitation",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "hasPrecipitation"
+          },
+          {
+            "type": "FunctionCall",
+            "properties": {
+              "functionName": "Json_Stringify",
+              "arguments": [
+                {
+                  "expressionType": "ColumnReference",
+                  "node": null,
+                  "columnName": "temperature",
+                  "columnPathSegments": []
+                }
+              ]
+            },
+            "alias": "temperature"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "realFeelTemperature",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "realFeelTemperature"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "realFeelTemperatureShade",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "realFeelTemperatureShade"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "relativeHumidity",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "relativeHumidity"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "dewPoint",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "dewPoint"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "wind",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "wind"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "windGust",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "windGust"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "uvIndex",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "uvIndex"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "uvIndexDescription",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "uvIndexDescription"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "visibility",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "visibility"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "obstructionsToVisibility",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "obstructionsToVisibility"
+          },
+          {
+            "type": "Cast",
+            "properties": {
+              "targetDataType": "Nvarchar(max)",
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "cloudCover",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "cloudCover"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "cloudCeiling",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "cloudCeiling"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "pressure",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "pressure"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "pressureTendency",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "pressureTendency"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "pastTwentyFourHourTemperatureDeparture",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "pastTwentyFourHourTemperatureDeparture"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "apparentTemperature",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "apparentTemperature"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "windChillTemperature",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "windChillTemperature"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "wetBulbTemperature",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "wetBulbTemperature"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "precipitationSummary",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "precipitationSummary"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "temperatureSummary",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "temperatureSummary"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "daytime",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "daytime"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "location",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "location"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "locationName",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "locationName"
+          },
+          {
+            "type": "Rename",
+            "properties": {
+              "column": {
+                "expressionType": "ColumnReference",
+                "node": null,
+                "columnName": "iconCode",
+                "columnPathSegments": []
+              }
+            },
+            "alias": "iconCode"
+          }
+        ]
+      },
+      "inputSchemas": [
+        {
+          "name": "eswaltercalcagno-stream",
+          "schema": {
+            "columns": [
+              {
+                "name": "dateTime",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "description",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "iconCode",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "BigInt",
+                    "fields": null,
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "hasPrecipitation",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "temperature",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "realFeelTemperature",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "realFeelTemperatureShade",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "relativeHumidity",
+                "type": "BigInt",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "dewPoint",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "wind",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "direction",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "degrees",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "description",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "speed",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "windGust",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "direction",
+                    "type": "Record",
+                    "fields": [],
+                    "items": null
+                  },
+                  {
+                    "name": "speed",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "uvIndex",
+                "type": "BigInt",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "uvIndexDescription",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "visibility",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "obstructionsToVisibility",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "cloudCover",
+                "type": "BigInt",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "cloudCeiling",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "pressure",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "pressureTendency",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "description",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "code",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "pastTwentyFourHourTemperatureDeparture",
+                "type": "Record",
+                "fields": [],
+                "items": null
+              },
+              {
+                "name": "apparentTemperature",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "windChillTemperature",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "wetBulbTemperature",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitLabel",
+                    "type": "Nvarchar(max)",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "unitType",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "BigInt",
+                        "fields": null,
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "precipitationSummary",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "pastHour",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past3Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past6Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past9Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past12Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past18Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past24Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "value",
+                        "type": "Float",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitLabel",
+                        "type": "Nvarchar(max)",
+                        "fields": null,
+                        "items": null
+                      },
+                      {
+                        "name": "unitType",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "BigInt",
+                            "fields": null,
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "temperatureSummary",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "past6Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "minimum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      },
+                      {
+                        "name": "maximum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past12Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "minimum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      },
+                      {
+                        "name": "maximum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  },
+                  {
+                    "name": "past24Hours",
+                    "type": "Record",
+                    "fields": [
+                      {
+                        "name": "minimum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      },
+                      {
+                        "name": "maximum",
+                        "type": "Record",
+                        "fields": [
+                          {
+                            "name": "value",
+                            "type": "Float",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitLabel",
+                            "type": "Nvarchar(max)",
+                            "fields": null,
+                            "items": null
+                          },
+                          {
+                            "name": "unitType",
+                            "type": "Record",
+                            "fields": [
+                              {
+                                "name": "value",
+                                "type": "BigInt",
+                                "fields": null,
+                                "items": null
+                              }
+                            ],
+                            "items": null
+                          }
+                        ],
+                        "items": null
+                      }
+                    ],
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "daytime",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              },
+              {
+                "name": "location",
+                "type": "Record",
+                "fields": [
+                  {
+                    "name": "latitude",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  },
+                  {
+                    "name": "longitude",
+                    "type": "Float",
+                    "fields": null,
+                    "items": null
+                  }
+                ],
+                "items": null
+              },
+              {
+                "name": "locationName",
+                "type": "Nvarchar(max)",
+                "fields": null,
+                "items": null
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "compatibilityLevel": "1.1"
+}

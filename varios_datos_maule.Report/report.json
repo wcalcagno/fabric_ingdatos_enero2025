@@ -1,0 +1,42 @@
+{
+  "config": "{\"version\":\"5.69\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY25SU12\",\"version\":{\"visual\":\"2.5.0\",\"report\":\"3.1.0\",\"page\":\"2.3.0\"},\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"useEnhancedTooltips\":true,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY25SU12",
+            "path": "BaseThemes/CY25SU12.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Página 1",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "42df4e321d3c16c06000",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"212e63389b4c76b0cb7b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":389.09550657782336,\"y\":212.74286690586024,\"z\":0,\"width\":701.8395007688365,\"height\":447.3623522979669}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Sum(Kusto Query Result.realFeelTemperature_value)\"},{\"queryRef\":\"Sum(Kusto Query Result.wind_value)\"},{\"queryRef\":\"Sum(Kusto Query Result.temperature_value)\"}],\"Category\":[{\"queryRef\":\"Kusto Query Result.dateTime\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"k\",\"Entity\":\"Kusto Query Result\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"realFeelTemperature_value\"}},\"Function\":1},\"Name\":\"Sum(Kusto Query Result.realFeelTemperature_value)\",\"NativeReferenceName\":\"Promedio de realFeelTemperature_value\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"temperature_value\"}},\"Function\":1},\"Name\":\"Sum(Kusto Query Result.temperature_value)\",\"NativeReferenceName\":\"Promedio de temperature_value\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"wind_value\"}},\"Function\":1},\"Name\":\"Sum(Kusto Query Result.wind_value)\",\"NativeReferenceName\":\"Promedio de wind_value\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"dateTime\"},\"Name\":\"Kusto Query Result.dateTime\",\"NativeReferenceName\":\"dateTime\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"k\"}},\"Property\":\"realFeelTemperature_value\"}},\"Function\":1}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true}}",
+          "filters": "[]",
+          "height": 447.36,
+          "width": 701.84,
+          "x": 389.10,
+          "y": 212.74,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

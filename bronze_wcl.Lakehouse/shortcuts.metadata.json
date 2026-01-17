@@ -1,0 +1,26 @@
+[
+  {
+    "name": "simpsons_personajes",
+    "path": "/Files",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/simpsons_personajes",
+        "itemId": "97dcd5e0-e64e-4bdc-a5f8-5573677a7ad3",
+        "workspaceId": "20a08445-9f93-4c29-9361-8b4904f4d140"
+      }
+    }
+  },
+  {
+    "name": "simpson_personajes",
+    "path": "/Files",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Files/simpson_personajes",
+        "itemId": "97dcd5e0-e64e-4bdc-a5f8-5573677a7ad3",
+        "workspaceId": "20a08445-9f93-4c29-9361-8b4904f4d140"
+      }
+    }
+  }
+]

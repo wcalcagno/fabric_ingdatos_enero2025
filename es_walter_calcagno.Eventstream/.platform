@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Eventstream",
+    "displayName": "es_walter_calcagno"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f725790f-a4cb-bf31-4e15-1872b9ba9908"
+  }
+}

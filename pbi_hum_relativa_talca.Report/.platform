@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "pbi_hum_relativa_talca"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "07f3d3b3-bb3d-91ed-464e-ebb6dc7635ae"
+  }
+}
